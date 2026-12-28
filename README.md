@@ -79,7 +79,7 @@ Atualmente, estou fortalecendo minha base técnica por meio de estudos e projeto
 ##  Objetivos de desenvolvimento
 
 - Evoluir em lógica de programação e resolução de problemas.
-- Aprofundar Python, Java e desenvolvimento web.
+- Aprofundar Python e desenvolvimento web.
 - Fortalecer SQL, PostgreSQL e modelagem de dados.
 - Aprender arquitetura de software e desenvolvimento backend.
 - Criar aplicações documentadas, funcionais e úteis.
