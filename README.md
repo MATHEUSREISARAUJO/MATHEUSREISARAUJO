@@ -1,85 +1,126 @@
-#  Hello, I'm Matheus Reis
+<div align="center">
 
-### Software Development | Systems Analysis | Automation
+# 👋 Olá, eu sou Matheus Reis
 
- Systems Analysis and Development student at Unianchieta — Expected graduation: 2027.
+### Software Development · Systems Analysis · Automation
 
- Interested in building software solutions, database systems, business automation and technology-driven process improvements.
+**Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-reis-araujo-0994a2355/)
+![Profile views](https://komarev.com/ghpvc/?username=MATHEUSREISARAUJO&color=58A6FF&style=flat-square)
+
+</div>
 
 ---
 
-##  About Me
+##  Sobre mim
 
-I am a technology student interested in the connection between software development and real-world business challenges.
+```text
+┌──────────────────────────────────────────────────────┐
+│    ADS — Unianchieta                                 │
+│    Conclusão prevista: 2027                          │
+│                                                      │
+│    Desenvolvimento de software e sistemas            │
+│    SQL · PostgreSQL · Modelagem de dados             │
+│    Automação · Análise de processos · Excel          │
+│                                                      │
+│    Transformar problemas reais em soluções           │
+│      tecnológicas úteis e bem estruturadas           │
+└──────────────────────────────────────────────────────┘
+```
 
-My experience combines administrative and operational processes with the development of technology projects.
+Tenho interesse em desenvolvimento de software, banco de dados, automação e sistemas de gestão. Minha experiência com rotinas administrativas e operacionais também me ajuda a identificar oportunidades de melhoria e pensar em soluções alinhadas às necessidades dos processos.
 
-I enjoy analyzing problems, structuring information and transforming ideas into practical systems.
+Atualmente, estou fortalecendo minha base técnica por meio de estudos e projetos práticos.
 
-Currently, I am focused on strengthening my programming, database and software development skills through practical projects.
+---
 
-## My contribution 
+##  Tecnologias e ferramentas
+
+**Estudos e desenvolvimento**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Banco de dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
+
+**Ferramentas e produtividade**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_Corporativo-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+> As tecnologias listadas representam ferramentas estudadas ou utilizadas em projetos. O nível de domínio varia; não significa experiência profissional avançada em todas elas.
+
+---
+
+##  Projetos e áreas de interesse
+
+| Projeto / área | Descrição |
+|---|---|
+| **PRUMO** | Conceito de sistema integrado de gestão operacional, com processos de materiais, logística, compras, acompanhamento e controle. |
+| **CardPulse** | Projeto de organização e visualização de informações financeiras, com dashboards e análise de lançamentos. |
+| **Painel de Infraestrutura** | Dashboard para acompanhamento de endereços, obras, atividades e informações operacionais. |
+| **SQL & PostgreSQL** | Estudos de consultas, estruturação e modelagem de bancos de dados. |
+| **Automação com Excel** | Organização de planilhas, fórmulas, consolidação de dados e processamento de arquivos. |
+
+> Os nomes acima identificam projetos e frentes de trabalho já discutidos. Adicione links somente para repositórios públicos que estejam revisados e prontos para apresentação.
+
+---
+
+##  Objetivos de desenvolvimento
+
+- Evoluir em lógica de programação e resolução de problemas.
+- Aprofundar Python, Java e desenvolvimento web.
+- Fortalecer SQL, PostgreSQL e modelagem de dados.
+- Aprender arquitetura de software e desenvolvimento backend.
+- Criar aplicações documentadas, funcionais e úteis.
+- Conectar tecnologia, dados e melhoria de processos.
+
+---
+
+##  Minhas contribuições
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MATHEUSREISARAUJO/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO/output/github-contribution-grid-snake.svg">
-  <img alt="Cobrinha das contribuições do GitHub" src="https://raw.githubusercontent.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO/output/github-contribution-grid-snake.svg">
+  <img alt="Animação das contribuições do GitHub" src="https://raw.githubusercontent.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO/output/github-contribution-grid-snake.svg">
 </picture>
-
-##  Technologies & Tools
-
-**Programming & Web Development**
-
-- Python
-- JavaScript
-- HTML & CSS
-- React
-- TypeScript
-
-
-**Databases**
-
-- SQL
-- PostgreSQL
-- pgAdmin
-
-**Tools & Productivity**
-
-- Git & GitHub
-- Visual Studio Code
-- GitHub Desktop
-- Excel (Corporate)
-
-##  Featured Projects
-
-###  PRUMO — Business Management System
-An independent project concept focused on operational management, inventory, materials, purchasing workflows and process organization.
-
-###  CardPulse — Financial Data Dashboard
-A project focused on financial information organization, transaction analysis and interactive dashboards.
-
-###  Infrastructure Dashboard
-A system for organizing and monitoring operational information, addresses and infrastructure activities.
-
-##  Current Goals
-
-- Improve programming logic and problem-solving.
-- Develop practical applications using Python and JavaScript.
-- Deepen my knowledge of PostgreSQL and database modeling.
-- Learn software architecture and backend development.
-- Build reliable, documented and useful software projects.
-
-##  My Development Journey
-
-I believe in continuous learning, practical experimentation and building solutions that create real value.
-
-**Technology is not just about writing code. It's about solving problems.**
-
-##  Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/matheus-reis-araujo-0994a2355/)
-- [GitHub](https://github.com/MATHEUSREISARAUJO)
 
 ---
 
-<sub>Building, learning and improving — one project at a time.</sub>
+##  Atividade no GitHub
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MATHEUSREISARAUJO&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MATHEUSREISARAUJO&layout=compact&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MATHEUSREISARAUJO&theme=github-dark-blue&hide_border=true)
+
+</div>
+
+---
+
+##  Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Matheus_Reis-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-reis-araujo-0994a2355/)
+
+---
+
+<div align="center">
+
+**Tecnologia não é apenas escrever código. É resolver problemas.**
+
+*Aprendendo, construindo e evoluindo — um projeto de cada vez.*
+
+</div>
