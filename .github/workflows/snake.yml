@@ -12,18 +12,115 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: MATHEUSREISARAUJO
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Gerar SVG da cobrinha
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          python3 <<'PY'
+          import datetime as dt
+          import json
+          import os
+          import urllib.request
 
-      - name: Publish to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+          login = "MATHEUSREISARAUJO"
+          today = dt.date.today()
+          start = today - dt.timedelta(days=365)
+          query = """
+          query($login: String!, $from: DateTime!, $to: DateTime!) {
+            user(login: $login) {
+              contributionsCollection(from: $from, to: $to) {
+                contributionCalendar {
+                  weeks {
+                    contributionDays {
+                      date
+                      contributionCount
+                      color
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+          body = json.dumps({
+              "query": query,
+              "variables": {
+                  "login": login,
+                  "from": start.isoformat() + "T00:00:00Z",
+                  "to": today.isoformat() + "T23:59:59Z",
+              },
+          }).encode()
+          request = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=body,
+              headers={
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "Content-Type": "application/json",
+                  "User-Agent": "snake-workflow",
+              },
+          )
+          with urllib.request.urlopen(request) as response:
+              payload = json.load(response)
+
+          weeks = payload["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+
+          def render(dark):
+              bg = "#0d1117" if dark else "#ffffff"
+              empty = "#161b22" if dark else "#ebedf0"
+              palette = ["#9be9a8", "#40c463", "#30a14e", "#216e39"]
+              if dark:
+                  palette = ["#0e4429", "#006d32", "#26a641", "#39d353"]
+
+              width = len(weeks) * 14 + 20
+              height = 8 * 14 + 20
+              pieces = [
+                  f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+                  f'<rect width="100%" height="100%" rx="6" fill="{bg}"/>',
+              ]
+              points = []
+              for x, week in enumerate(weeks):
+                  days = week["contributionDays"]
+                  for y, day in enumerate(days):
+                      if y >= 7:
+                          continue
+                      cx = 10 + x * 14
+                      cy = 10 + y * 14
+                      count = day["contributionCount"]
+                      level = 0 if count == 0 else 1 if count < 3 else 2 if count < 6 else 3
+                      if count >= 10:
+                          level = 3
+                      fill = empty if level == 0 else palette[level - 1]
+                      pieces.append(f'<rect x="{cx}" y="{cy}" width="10" height="10" rx="2" fill="{fill}"/>')
+                      if level > 0:
+                          points.append((cx + 5, cy + 5))
+
+              if points:
+                  path = "M " + " L ".join(f"{x} {y}" for x, y in points)
+                  pieces.append('<circle r="5" fill="#f2cc60" stroke="#000" stroke-width="1">')
+                  pieces.append(f'<animateMotion dur="8s" repeatCount="indefinite" path="{path}"/>')
+                  pieces.append('</circle>')
+
+              pieces.append('</svg>')
+              suffix = "-dark" if dark else ""
+              with open(f"dist/github-contribution-grid-snake{suffix}.svg", "w", encoding="utf-8") as output:
+                  output.write("".join(pieces))
+
+          render(False)
+          render(True)
+          PY
+
+      - name: Publicar branch output
+        shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Atualizar cobrinha de contribuicoes"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO.git"
+          git push --force origin output
