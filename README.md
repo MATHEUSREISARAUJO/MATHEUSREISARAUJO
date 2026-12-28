@@ -66,7 +66,7 @@ Atualmente, estou fortalecendo minha base técnica por meio de estudos e projeto
 | Projeto / área | Descrição |
 |---|---|
 | **PRUMO** | Conceito de sistema integrado de gestão operacional, com processos de materiais, logística, compras, acompanhamento e controle. |
-| **CardPulse** | Projeto de organização e visualização de informações financeiras, com dashboards e análise de lançamentos. |
+| **CPR** | Projeto de organização e visualização de informações financeiras, com dashboards e análise de lançamentos. |
 | **Painel de Infraestrutura** | Dashboard para acompanhamento de endereços, obras, atividades e informações operacionais. |
 | **SQL & PostgreSQL** | Estudos de consultas, estruturação e modelagem de bancos de dados. |
 | **Automação com Excel** | Organização de planilhas, fórmulas, consolidação de dados e processamento de arquivos. |
