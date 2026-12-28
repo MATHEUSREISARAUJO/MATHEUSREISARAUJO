@@ -18,6 +18,14 @@ I enjoy analyzing problems, structuring information and transforming ideas into 
 
 Currently, I am focused on strengthening my programming, database and software development skills through practical projects.
 
+## My contribution 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MATHEUSREISARAUJO/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO/output/github-contribution-grid-snake.svg">
+  <img alt="Cobrinha das contribuições do GitHub" src="https://raw.githubusercontent.com/MATHEUSREISARAUJO/MATHEUSREISARAUJO/output/github-contribution-grid-snake.svg">
+</picture>
+
 ##  Technologies & Tools
 
 **Programming & Web Development**
