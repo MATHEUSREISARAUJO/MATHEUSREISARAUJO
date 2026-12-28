@@ -15,8 +15,6 @@
 
 ##  Sobre mim
 
-<img src="avatar-lego.png" width="100" alt="Avatar LEGO de Matheus Reis">
-
 ```text
 ┌──────────────────────────────────────────────────────┐
 │    ADS — Unianchieta                                 │
