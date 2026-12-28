@@ -44,13 +44,13 @@ Currently, I am focused on strengthening my programming, database and software d
 
 ##  Featured Projects
 
-### 🔹 PRUMO — Business Management System
+###  PRUMO — Business Management System
 An independent project concept focused on operational management, inventory, materials, purchasing workflows and process organization.
 
-### 🔹 CardPulse — Financial Data Dashboard
+###  CardPulse — Financial Data Dashboard
 A project focused on financial information organization, transaction analysis and interactive dashboards.
 
-### 🔹 Infrastructure Dashboard
+###  Infrastructure Dashboard
 A system for organizing and monitoring operational information, addresses and infrastructure activities.
 
 ##  Current Goals
