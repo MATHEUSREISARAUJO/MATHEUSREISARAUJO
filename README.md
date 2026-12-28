@@ -5,7 +5,6 @@
 ### Software Development · Systems Analysis · Automation
 
 **Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-reis-araujo-0994a2355/)
 ![Profile views](https://komarev.com/ghpvc/?username=MATHEUSREISARAUJO&color=58A6FF&style=flat-square)
 
@@ -100,10 +99,6 @@ Atualmente, estou fortalecendo minha base técnica por meio de estudos e projeto
 ##  Atividade no GitHub
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MATHEUSREISARAUJO&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MATHEUSREISARAUJO&layout=compact&theme=github_dark&hide_border=true)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MATHEUSREISARAUJO&theme=github-dark-blue&hide_border=true)
 
